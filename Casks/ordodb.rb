@@ -14,7 +14,7 @@ cask "ordodb" do
   url "https://github.com/emillz/ordodb-releases/releases/download/v#{version}/OrdoDB-#{version}-mac-universal.dmg"
   name "OrdoDB"
   desc "Database client for MySQL, PostgreSQL, SQLite, SQL Server and more"
-  homepage "https://emillz.github.io/ordodb-releases/"
+  homepage "https://ordodb.app/"
 
   # New versions are found from the newest GitHub release
   livecheck do

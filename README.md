@@ -1,6 +1,6 @@
 # OrdoDB for Homebrew
 
-Install [OrdoDB](https://emillz.github.io/ordodb-releases/), a fast, friendly
+Install [OrdoDB](https://ordodb.app/), a fast, friendly
 database client for MySQL, MariaDB, PostgreSQL, SQLite, SQL Server and more,
 with [Homebrew](https://brew.sh):
 
