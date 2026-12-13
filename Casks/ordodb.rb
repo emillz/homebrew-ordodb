@@ -7,9 +7,9 @@
 # the official Homebrew/homebrew-cask repo.
 
 cask "ordodb" do
-  version "1.2.7"
+  version "1.2.8"
   # Checksum of the .dmg (GitHub shows it as the file's "digest" on the release)
-  sha256 "e3d0cdbcab2cb934185d6e333564ef13b31dce1381b0639aa65c86203ca84e50"
+  sha256 "24e4e32f0995af86d3f724576c3c5a32f54c93c49c0df05158b95756a6034759"
 
   url "https://github.com/emillz/ordodb-releases/releases/download/v#{version}/OrdoDB-#{version}-mac-universal.dmg"
   name "OrdoDB"
